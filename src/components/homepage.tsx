@@ -147,30 +147,6 @@ export function Homepage() {
                   WhatsApp Now
                 </a>
               </div>
-
-              {/* Stats row - highlighted cards */}
-              <div className="mt-6 sm:mt-8 grid grid-cols-3 gap-3 sm:gap-4">
-                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
-                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
-                    1000+
-                  </span>
-                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">Vehicles</p>
-                </div>
-                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
-                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
-                    50+
-                  </span>
-                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">
-                    Fleet Clients
-                  </p>
-                </div>
-                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
-                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
-                    9+
-                  </span>
-                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">Locations</p>
-                </div>
-              </div>
             </div>
 
             {/* RIGHT COLUMN - Lead Form */}
