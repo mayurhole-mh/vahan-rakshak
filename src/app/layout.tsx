@@ -46,9 +46,9 @@ export const metadata: Metadata = {
   creator: "Vahan Rakshak",
   publisher: "Vahan Rakshak",
   robots: {
-    index: false,
-    follow: false,
-    googleBot: { index: false, follow: false, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 },
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-video-preview": -1, "max-image-preview": "large", "max-snippet": -1 },
   },
   openGraph: {
     type: "website",
