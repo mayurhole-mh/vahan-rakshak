@@ -148,27 +148,27 @@ export function Homepage() {
                 </a>
               </div>
 
-              {/* Small stats row */}
-              <div className="mt-6 sm:mt-8 flex gap-6 sm:gap-8 flex-wrap">
-                <div>
-                  <span className="text-xl font-bold text-[#059669] font-[family-name:var(--font-poppins-family)]">
+              {/* Stats row - highlighted cards */}
+              <div className="mt-6 sm:mt-8 grid grid-cols-3 gap-3 sm:gap-4">
+                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
+                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
                     1000+
                   </span>
-                  <p className="text-xs sm:text-sm text-gray-500">Vehicles</p>
+                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">Vehicles</p>
                 </div>
-                <div>
-                  <span className="text-xl font-bold text-[#059669] font-[family-name:var(--font-poppins-family)]">
+                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
+                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
                     50+
                   </span>
-                  <p className="text-xs sm:text-sm text-gray-500">
+                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">
                     Fleet Clients
                   </p>
                 </div>
-                <div>
-                  <span className="text-xl font-bold text-[#059669] font-[family-name:var(--font-poppins-family)]">
+                <div className="bg-white/90 backdrop-blur-sm rounded-xl sm:rounded-2xl px-3 py-3 sm:px-5 sm:py-4 text-center shadow-lg border border-emerald-100">
+                  <span className="block text-2xl sm:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)] leading-tight">
                     9+
                   </span>
-                  <p className="text-xs sm:text-sm text-gray-500">Locations</p>
+                  <p className="text-xs sm:text-sm font-semibold text-gray-600 mt-1">Locations</p>
                 </div>
               </div>
             </div>
@@ -182,22 +182,22 @@ export function Homepage() {
       </section>
 
       {/* ========== 2. STATS SECTION ========== */}
-      <section className="relative z-10 bg-gray-50 py-12 sm:py-16">
+      <section className="relative z-10 bg-gray-50 py-14 sm:py-20">
         <div className="max-w-5xl mx-auto px-4 sm:px-8">
-          <div className="bg-white rounded-2xl sm:rounded-3xl shadow-2xl border border-gray-100 px-4 sm:px-8 py-6 sm:py-10">
-            <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-8">
+          <div className="bg-white rounded-2xl sm:rounded-3xl shadow-2xl border border-gray-100 px-4 sm:px-8 py-8 sm:py-12">
+            <div className="grid grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8">
               {statsData.map((stat) => {
                 const IconComponent = stat.icon;
                 return (
                   <div key={stat.label} className="flex items-center gap-3 sm:gap-4">
-                    <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-gradient-to-br from-emerald-50 to-amber-50 flex items-center justify-center shrink-0">
-                      <IconComponent className="w-5 h-5 sm:w-6 sm:h-6 text-[#059669]" />
+                    <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-xl bg-gradient-to-br from-emerald-50 to-amber-50 flex items-center justify-center shrink-0">
+                      <IconComponent className="w-6 h-6 sm:w-7 sm:h-7 text-[#059669]" />
                     </div>
                     <div className="min-w-0">
-                      <p className="text-2xl sm:text-3xl font-bold font-[family-name:var(--font-poppins-family)] text-foreground">
+                      <p className="text-2xl sm:text-3xl lg:text-4xl font-extrabold bg-gradient-to-r from-[#059669] to-[#10B981] bg-clip-text text-transparent font-[family-name:var(--font-poppins-family)]">
                         {stat.value}
                       </p>
-                      <p className="text-xs sm:text-sm text-gray-500 truncate">
+                      <p className="text-xs sm:text-sm font-semibold text-gray-500 truncate">
                         {stat.label}
                       </p>
                     </div>
